@@ -1,0 +1,104 @@
+.td-dashboard {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.td-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(146px, 100%), 1fr));
+  gap: 0.8rem;
+  margin: 0;
+}
+.td-metrics > div {
+  display: grid;
+  gap: 0.22rem;
+  align-content: start;
+  border: 1px solid var(--td-border);
+  border-top: 3px solid #93cdb9;
+  border-radius: 12px;
+  background: white;
+  padding: 1rem;
+}
+.td-metrics dt {
+  color: var(--td-muted);
+  font-size: 0.82rem;
+}
+.td-metrics dd {
+  margin: 0;
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1.12;
+  font-variant-numeric: tabular-nums;
+}
+.td-metrics .td-metric-detail {
+  font-weight: 400;
+  color: var(--td-muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+}
+.td-report-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.td-report-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.td-report-item {
+  padding: 0.8rem 1.2rem;
+  border-top: 1px solid var(--td-border);
+  overflow-wrap: anywhere;
+}
+.td-distribution > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+}
+.td-report-track {
+  height: 6px;
+  background: #e3efeb;
+  border-radius: 99px;
+  margin: 0.5rem 0 0.22rem;
+  overflow: hidden;
+}
+.td-report-track span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--td-green);
+}
+.td-event {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.65rem;
+}
+.td-event div {
+  flex: 1;
+  min-width: 0;
+}
+.td-event small {
+  display: block;
+}
+.td-event time {
+  color: var(--td-muted);
+  white-space: nowrap;
+  font-size: 0.78rem;
+}
+.td-report-foot {
+  padding: 0.72rem 1.2rem;
+  border-top: 1px solid var(--td-border);
+  color: var(--td-muted);
+  font-size: 0.81rem;
+}
+.td-admin .tenant-panels {
+  margin-top: 1rem;
+}
+@media (max-width: 1030px) {
+  .td-report-grid {
+    grid-template-columns: 1fr;
+  }
+}

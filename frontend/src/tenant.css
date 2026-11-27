@@ -1,0 +1,153 @@
+.tenant-console {
+  min-height: 100vh;
+  background: #f1f5f4;
+  color: #162831;
+}
+.tenant-header {
+  background: #112b32;
+  padding-block: 0.9rem;
+}
+.tenant-header .mark {
+  color: #a6edbb;
+}
+.tenant-main {
+  max-width: 1130px;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 3rem);
+}
+.tenant-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(1.15rem, 4vw, 2rem);
+  margin-bottom: 1.2rem;
+  border: 1px solid #dfe7e7;
+  border-radius: 14px;
+  background: white;
+}
+.tenant-intro h1 {
+  overflow-wrap: anywhere;
+  font-size: clamp(1.8rem, 4.5vw, 2.8rem);
+}
+.tenant-identity {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.75rem;
+  margin-top: 0.7rem;
+  color: #536771;
+  font-size: 0.83rem;
+  overflow-wrap: anywhere;
+}
+.tenant-identity strong {
+  background: #e0f2e8;
+  color: #14513f;
+  border-radius: 6px;
+  padding: 0.19rem 0.46rem;
+}
+.tenant-intro .quiet {
+  flex: none;
+}
+.tenant-panels {
+  border: 1px solid #dfe7e7;
+  border-radius: 12px;
+  background: white;
+}
+.tenant-module-tabs {
+  border-bottom: 1px solid #dfe7e7;
+  padding-inline: 0.65rem;
+  background: #f9fbfa;
+  border-radius: 12px 12px 0 0;
+}
+.tenant-module-tabs .account-tabs {
+  display: flex;
+  overflow-x: auto;
+  gap: 0.22rem;
+  padding: 0.35rem 0.15rem 0;
+  scrollbar-width: thin;
+}
+.tenant-module-tabs button {
+  flex: none;
+  min-height: 44px;
+  padding: 0.5rem 0.73rem;
+  border-bottom: 3px solid transparent;
+  border-radius: 6px 6px 0 0;
+  color: #536771;
+  background: transparent;
+  font-size: 0.9rem;
+}
+.tenant-module-tabs button:hover {
+  background: #ecf5f0;
+}
+.tenant-module-tabs [aria-selected="true"] {
+  color: #125841;
+  background: #e5f3eb;
+  border-bottom-color: #136750;
+}
+.tenant-module-tabs button:focus-visible {
+  outline-offset: -3px;
+}
+.tenant-module-tabs [aria-disabled="true"] {
+  opacity: 0.6;
+  cursor: default;
+}
+.tenant-panels section {
+  border: 0;
+  margin: 0;
+  border-radius: 0 0 12px 12px;
+}
+.tenant-loading {
+  padding: 1.25rem;
+  color: #536771;
+}
+.tenant-locked {
+  margin-top: 1rem;
+  border: 1px solid #dfe7e7;
+  background: #f9fbfa;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  color: #425b65;
+  font-size: 0.87rem;
+}
+.tenant-locked summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.tenant-locked ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.7rem 0 0;
+}
+.tenant-locked li {
+  padding: 0.15rem 0.5rem;
+  border: 1px solid #dfe7e7;
+  border-radius: 5px;
+}
+.tenant-no-access p {
+  margin-top: 0.55rem;
+  color: #536771;
+}
+[role="tabpanel"]:focus-visible {
+  outline: 2px solid #4f9b84;
+  outline-offset: -2px;
+}
+@media (max-width: 650px) {
+  .tenant-module-tabs .account-tabs {
+    flex-wrap: wrap;
+    padding-bottom: 0.35rem;
+  }
+}
+@media (max-width: 520px) {
+  .tenant-intro {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  .tenant-module-tabs {
+    padding-inline: 0.35rem;
+  }
+}

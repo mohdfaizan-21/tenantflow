@@ -1,0 +1,383 @@
+:root {
+  font:
+    16px/1.5 "Segoe UI",
+    system-ui,
+    sans-serif;
+  color: #182d28;
+  background: #f4f5ef;
+  --forest: #183e33;
+  --lime: #d4eca2;
+  --line: #d9ded3;
+  --muted: #53675f;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+}
+button,
+select {
+  cursor: pointer;
+}
+button {
+  border: 0;
+  font-weight: 600;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #649d69;
+  outline-offset: 3px;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+.brand {
+  font-size: 1.26rem;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+.mark {
+  display: inline-flex;
+  gap: 3px;
+  align-items: center;
+  height: 1.5rem;
+}
+.mark i {
+  display: block;
+  width: 5px;
+  height: 16px;
+  background: currentColor;
+  transform: skewY(-25deg);
+}
+.mark i:nth-child(2) {
+  height: 25px;
+}
+.mark i:nth-child(3) {
+  height: 19px;
+}
+.login {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(20rem, 0.95fr) 1.05fr;
+}
+.login-aside {
+  background: var(--forest);
+  color: #fbfaf1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(2rem, 5vw, 6rem);
+  overflow: hidden;
+}
+.cover {
+  margin: 3rem 0;
+}
+.cover-art {
+  position: relative;
+  width: 165px;
+  height: 128px;
+  margin-bottom: 2rem;
+}
+.cover-art span {
+  position: absolute;
+  height: 60px;
+  width: 120px;
+  border: 1px solid #b1c89e;
+  transform: skewY(-18deg);
+  background: #204b3e;
+}
+.cover-art span:nth-child(2) {
+  top: 24px;
+  left: 18px;
+}
+.cover-art span:nth-child(3) {
+  top: 48px;
+  left: 36px;
+  background: var(--lime);
+}
+h1,
+h2,
+h3 {
+  line-height: 1.12;
+  letter-spacing: -0.045em;
+}
+.cover h1,
+.login-form h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.cover h1 {
+  font-size: clamp(3rem, 6vw, 6.5rem);
+}
+.cover p {
+  color: #d3e0cf;
+  max-width: 24rem;
+  margin-top: 1.5rem;
+}
+.docs {
+  color: inherit;
+  text-underline-offset: 4px;
+  font-size: 0.88rem;
+}
+.login-main {
+  display: grid;
+  place-items: center;
+  padding: 2rem;
+}
+.login-form {
+  width: min(100%, 360px);
+}
+.login-form h2 {
+  font-size: 3rem;
+}
+.sub {
+  color: var(--muted);
+  margin-top: 0.65rem;
+}
+.login-form .sub {
+  margin-bottom: 2rem;
+}
+label {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.87rem;
+  font-weight: 600;
+}
+input,
+select {
+  border: 1px solid #aab8af;
+  border-radius: 5px;
+  background: #fff;
+  color: inherit;
+  padding: 0.65rem 0.8rem;
+  min-width: 0;
+}
+.login-form label {
+  margin: 1rem 0;
+}
+.primary,
+.quiet,
+.danger {
+  border-radius: 5px;
+  padding: 0.65rem 1rem;
+}
+.primary {
+  background: var(--forest);
+  color: white;
+}
+.login-form .primary {
+  margin-top: 0.55rem;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+.quiet {
+  background: #fff;
+  border: 1px solid #acb9af;
+  color: var(--forest);
+}
+.text {
+  background: transparent;
+  color: var(--forest);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding: 0.45rem;
+}
+.danger {
+  background: #f4ddd3;
+  color: #79361e;
+}
+.alert {
+  background: #ffede1;
+  color: #732e14;
+  border-left: 3px solid #ab5c37;
+  padding: 0.7rem 1rem;
+  margin: 1rem 0;
+}
+header {
+  background: var(--forest);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem clamp(1.2rem, 6vw, 6rem);
+  gap: 1rem;
+}
+.header-actions,
+.actions,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+header .quiet {
+  color: white;
+  background: transparent;
+  border-color: #779487;
+}
+.section-title,
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 0.65rem;
+}
+section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: clamp(1.1rem, 3vw, 2rem);
+  margin: 1.2rem 0;
+}
+h2 {
+  font-size: 1.35rem;
+}
+.count,
+small {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+.inline {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.inline label {
+  flex: 1;
+  min-width: 9rem;
+}
+.section-title + .inline {
+  margin: 1rem 0;
+}
+.row {
+  border-top: 1px solid var(--line);
+  padding: 1rem 0;
+}
+.section-title + .row {
+  margin-top: 1rem;
+}
+.row:last-child {
+  padding-bottom: 0;
+}
+.row small {
+  display: block;
+  margin-top: 0.2rem;
+}
+.row strong {
+  overflow-wrap: anywhere;
+}
+.row .inline {
+  width: 100%;
+}
+.empty {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+nav {
+  justify-content: flex-end;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+@media (max-width: 700px) {
+  .login {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+  .login-aside {
+    padding: 1.5rem;
+  }
+  .cover {
+    margin: 1.5rem 0;
+  }
+  .cover h1 {
+    font-size: 2.4rem;
+  }
+  .cover h1 br {
+    display: none;
+  }
+  .cover h1 br:after {
+    content: " ";
+  }
+  .cover-art {
+    display: none;
+  }
+  .cover p {
+    margin-top: 0.5rem;
+  }
+  .login-main {
+    padding: 2rem 1.5rem;
+  }
+  .header-actions {
+    gap: 0.5rem;
+  }
+  header .docs {
+    display: none;
+  }
+  .project {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .actions {
+    gap: 0.2rem;
+  }
+  .inline button {
+    white-space: nowrap;
+  }
+}
+
+.module-description {
+  color: var(--muted);
+  margin: 0.5rem 0 1.25rem;
+}
+.module-form {
+  margin-bottom: 1.2rem;
+}
+.module-form textarea {
+  font: inherit;
+  color: inherit;
+  border: 1px solid #aab8af;
+  border-radius: 5px;
+  padding: 0.6rem;
+  resize: vertical;
+}
+.module-row {
+  flex-wrap: wrap;
+}
+.module-row strong {
+  white-space: pre-wrap;
+}
+.module-row a {
+  color: var(--forest);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.module-row > div:first-child {
+  min-width: 0;
+}
