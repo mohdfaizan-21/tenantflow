@@ -1,0 +1,5 @@
+.local/
+private/
+*.pdf
+node_modules/
+.env
